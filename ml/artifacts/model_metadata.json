@@ -1,0 +1,989 @@
+{
+  "best_model_name": "Linear Support Vector Classifier (Calibrated)",
+  "confidence_calibrated": true,
+  "confidence_method": "Platt Sigmoid Calibration (CalibratedClassifierCV)",
+  "trained_at": "2026-12-16T15:56:46.584966+00:00",
+  "train_samples": 96,
+  "test_samples": 24,
+  "vocabulary_size": 3326,
+  "labels": [
+    "Business",
+    "Entertainment",
+    "Health",
+    "Politics",
+    "Sports",
+    "Technology"
+  ],
+  "dataset_stats": {
+    "dataset_path": "C:\\Users\\rajpu\\Downloads\\news-network-classification\\news-network-classification\\data\\raw\\news.csv",
+    "initial_rows": 120,
+    "missing_rows_dropped": 0,
+    "duplicate_rows_removed": 0,
+    "clean_rows": 120,
+    "categories": [
+      "Business",
+      "Entertainment",
+      "Health",
+      "Politics",
+      "Sports",
+      "Technology"
+    ],
+    "category_counts": {
+      "Technology": 20,
+      "Business": 20,
+      "Sports": 20,
+      "Health": 20,
+      "Politics": 20,
+      "Entertainment": 20
+    },
+    "clean_rows_post_nlp": 120
+  },
+  "model_comparison": {
+    "Multinomial Naive Bayes": {
+      "accuracy": 0.75,
+      "precision_weighted": 0.7944,
+      "recall_weighted": 0.75,
+      "f1_weighted": 0.7563,
+      "precision_macro": 0.7944,
+      "recall_macro": 0.75,
+      "f1_macro": 0.7563,
+      "classification_report": {
+        "Business": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Entertainment": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1-score": 0.8,
+          "support": 4.0
+        },
+        "Health": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Politics": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 4.0
+        },
+        "Sports": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Technology": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.7944444444444443,
+          "recall": 0.75,
+          "f1-score": 0.7563492063492063,
+          "support": 24.0
+        },
+        "weighted avg": {
+          "precision": 0.7944444444444443,
+          "recall": 0.75,
+          "f1-score": 0.7563492063492063,
+          "support": 24.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Business",
+          "Entertainment",
+          "Health",
+          "Politics",
+          "Sports",
+          "Technology"
+        ],
+        "matrix": [
+          [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    "Logistic Regression": {
+      "accuracy": 0.75,
+      "precision_weighted": 0.8036,
+      "recall_weighted": 0.75,
+      "f1_weighted": 0.7581,
+      "precision_macro": 0.8036,
+      "recall_macro": 0.75,
+      "f1_macro": 0.7581,
+      "classification_report": {
+        "Business": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Entertainment": {
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1-score": 0.7272727272727273,
+          "support": 4.0
+        },
+        "Health": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Politics": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 4.0
+        },
+        "Sports": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Technology": {
+          "precision": 0.75,
+          "recall": 0.75,
+          "f1-score": 0.75,
+          "support": 4.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.8035714285714285,
+          "recall": 0.75,
+          "f1-score": 0.7581168831168831,
+          "support": 24.0
+        },
+        "weighted avg": {
+          "precision": 0.8035714285714285,
+          "recall": 0.75,
+          "f1-score": 0.7581168831168831,
+          "support": 24.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Business",
+          "Entertainment",
+          "Health",
+          "Politics",
+          "Sports",
+          "Technology"
+        ],
+        "matrix": [
+          [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      }
+    },
+    "Linear Support Vector Classifier (Calibrated)": {
+      "accuracy": 0.7917,
+      "precision_weighted": 0.8222,
+      "recall_weighted": 0.7917,
+      "f1_weighted": 0.7921,
+      "precision_macro": 0.8222,
+      "recall_macro": 0.7917,
+      "f1_macro": 0.7921,
+      "classification_report": {
+        "Business": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Entertainment": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1-score": 0.8,
+          "support": 4.0
+        },
+        "Health": {
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1-score": 0.8571428571428571,
+          "support": 4.0
+        },
+        "Politics": {
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "f1-score": 0.5714285714285714,
+          "support": 4.0
+        },
+        "Sports": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 4.0
+        },
+        "Technology": {
+          "precision": 0.6,
+          "recall": 0.75,
+          "f1-score": 0.6666666666666666,
+          "support": 4.0
+        },
+        "accuracy": 0.7916666666666666,
+        "macro avg": {
+          "precision": 0.8222222222222221,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.792063492063492,
+          "support": 24.0
+        },
+        "weighted avg": {
+          "precision": 0.8222222222222221,
+          "recall": 0.7916666666666666,
+          "f1-score": 0.792063492063492,
+          "support": 24.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "Business",
+          "Entertainment",
+          "Health",
+          "Politics",
+          "Sports",
+          "Technology"
+        ],
+        "matrix": [
+          [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            3
+          ]
+        ]
+      }
+    }
+  },
+  "best_model_metrics": {
+    "accuracy": 0.7917,
+    "precision_weighted": 0.8222,
+    "recall_weighted": 0.7917,
+    "f1_weighted": 0.7921,
+    "precision_macro": 0.8222,
+    "recall_macro": 0.7917,
+    "f1_macro": 0.7921,
+    "classification_report": {
+      "Business": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 4.0
+      },
+      "Entertainment": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 4.0
+      },
+      "Health": {
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1-score": 0.8571428571428571,
+        "support": 4.0
+      },
+      "Politics": {
+        "precision": 0.6666666666666666,
+        "recall": 0.5,
+        "f1-score": 0.5714285714285714,
+        "support": 4.0
+      },
+      "Sports": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "Technology": {
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1-score": 0.6666666666666666,
+        "support": 4.0
+      },
+      "accuracy": 0.7916666666666666,
+      "macro avg": {
+        "precision": 0.8222222222222221,
+        "recall": 0.7916666666666666,
+        "f1-score": 0.792063492063492,
+        "support": 24.0
+      },
+      "weighted avg": {
+        "precision": 0.8222222222222221,
+        "recall": 0.7916666666666666,
+        "f1-score": 0.792063492063492,
+        "support": 24.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Business",
+        "Entertainment",
+        "Health",
+        "Politics",
+        "Sports",
+        "Technology"
+      ],
+      "matrix": [
+        [
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "category_keywords": {
+    "Business": [
+      {
+        "keyword": "costs",
+        "score": 0.0369
+      },
+      {
+        "keyword": "corporate",
+        "score": 0.0356
+      },
+      {
+        "keyword": "executives",
+        "score": 0.031
+      },
+      {
+        "keyword": "quarterly",
+        "score": 0.0284
+      },
+      {
+        "keyword": "airline",
+        "score": 0.0283
+      },
+      {
+        "keyword": "capacity",
+        "score": 0.0283
+      },
+      {
+        "keyword": "office",
+        "score": 0.0282
+      },
+      {
+        "keyword": "global",
+        "score": 0.0278
+      },
+      {
+        "keyword": "electric",
+        "score": 0.026
+      },
+      {
+        "keyword": "revenue",
+        "score": 0.0256
+      },
+      {
+        "keyword": "export",
+        "score": 0.0251
+      },
+      {
+        "keyword": "expansion",
+        "score": 0.0248
+      }
+    ],
+    "Entertainment": [
+      {
+        "keyword": "critics",
+        "score": 0.0479
+      },
+      {
+        "keyword": "drama",
+        "score": 0.0421
+      },
+      {
+        "keyword": "contemporary",
+        "score": 0.0378
+      },
+      {
+        "keyword": "releases",
+        "score": 0.0335
+      },
+      {
+        "keyword": "emerging",
+        "score": 0.0324
+      },
+      {
+        "keyword": "orchestra",
+        "score": 0.0324
+      },
+      {
+        "keyword": "music",
+        "score": 0.0313
+      },
+      {
+        "keyword": "live",
+        "score": 0.0313
+      },
+      {
+        "keyword": "performances",
+        "score": 0.0305
+      },
+      {
+        "keyword": "independent",
+        "score": 0.0301
+      },
+      {
+        "keyword": "film",
+        "score": 0.0298
+      },
+      {
+        "keyword": "season",
+        "score": 0.0291
+      }
+    ],
+    "Health": [
+      {
+        "keyword": "health",
+        "score": 0.0648
+      },
+      {
+        "keyword": "hospital",
+        "score": 0.0481
+      },
+      {
+        "keyword": "improve",
+        "score": 0.033
+      },
+      {
+        "keyword": "laboratories",
+        "score": 0.0297
+      },
+      {
+        "keyword": "therapy",
+        "score": 0.0286
+      },
+      {
+        "keyword": "regions",
+        "score": 0.0281
+      },
+      {
+        "keyword": "test",
+        "score": 0.0267
+      },
+      {
+        "keyword": "programs",
+        "score": 0.0256
+      },
+      {
+        "keyword": "blood",
+        "score": 0.0251
+      },
+      {
+        "keyword": "public",
+        "score": 0.0249
+      },
+      {
+        "keyword": "immunization",
+        "score": 0.0228
+      },
+      {
+        "keyword": "reduces",
+        "score": 0.0227
+      }
+    ],
+    "Politics": [
+      {
+        "keyword": "digital",
+        "score": 0.0409
+      },
+      {
+        "keyword": "regional",
+        "score": 0.0394
+      },
+      {
+        "keyword": "officials",
+        "score": 0.0385
+      },
+      {
+        "keyword": "public",
+        "score": 0.0354
+      },
+      {
+        "keyword": "construction",
+        "score": 0.0348
+      },
+      {
+        "keyword": "election",
+        "score": 0.0341
+      },
+      {
+        "keyword": "committee",
+        "score": 0.0325
+      },
+      {
+        "keyword": "lawmakers",
+        "score": 0.032
+      },
+      {
+        "keyword": "municipal",
+        "score": 0.0298
+      },
+      {
+        "keyword": "rules",
+        "score": 0.0295
+      },
+      {
+        "keyword": "elections",
+        "score": 0.0289
+      },
+      {
+        "keyword": "agreed",
+        "score": 0.0258
+      }
+    ],
+    "Sports": [
+      {
+        "keyword": "team",
+        "score": 0.0446
+      },
+      {
+        "keyword": "world",
+        "score": 0.0418
+      },
+      {
+        "keyword": "tournament",
+        "score": 0.0382
+      },
+      {
+        "keyword": "championship",
+        "score": 0.0351
+      },
+      {
+        "keyword": "speed",
+        "score": 0.031
+      },
+      {
+        "keyword": "final",
+        "score": 0.0307
+      },
+      {
+        "keyword": "round",
+        "score": 0.0303
+      },
+      {
+        "keyword": "second",
+        "score": 0.0301
+      },
+      {
+        "keyword": "half",
+        "score": 0.0301
+      },
+      {
+        "keyword": "national",
+        "score": 0.0296
+      },
+      {
+        "keyword": "squad",
+        "score": 0.0295
+      },
+      {
+        "keyword": "set",
+        "score": 0.0287
+      }
+    ],
+    "Technology": [
+      {
+        "keyword": "cloud",
+        "score": 0.0395
+      },
+      {
+        "keyword": "multi",
+        "score": 0.0384
+      },
+      {
+        "keyword": "database",
+        "score": 0.0371
+      },
+      {
+        "keyword": "latency",
+        "score": 0.0358
+      },
+      {
+        "keyword": "rust",
+        "score": 0.034
+      },
+      {
+        "keyword": "web",
+        "score": 0.0313
+      },
+      {
+        "keyword": "security",
+        "score": 0.0267
+      },
+      {
+        "keyword": "hybrid",
+        "score": 0.0264
+      },
+      {
+        "keyword": "internet",
+        "score": 0.0262
+      },
+      {
+        "keyword": "vendors",
+        "score": 0.0261
+      },
+      {
+        "keyword": "developers",
+        "score": 0.0254
+      },
+      {
+        "keyword": "open",
+        "score": 0.0248
+      }
+    ]
+  },
+  "sample_articles_by_category": {
+    "Business": [
+      {
+        "title": "Central Bank Holds Benchmark Interest Rates Steady Amid Inflation Data",
+        "content": "Monetary policymakers voted unanimously to keep borrowing costs unchanged while monitoring core consumer price trends and labor market resilience.",
+        "category": "Business"
+      },
+      {
+        "title": "Global Supply Chain Costs Stabilize Following Port Automation Upgrades",
+        "content": "Freight forwarders reported shorter container turnaround times and lower spot shipping rates across major trans-Pacific maritime corridors.",
+        "category": "Business"
+      },
+      {
+        "title": "Enterprise Software Firm Reports Strong Quarterly Recurring Revenue",
+        "content": "Subscription renewals and expansion into mid-market accounts drove an eighteen percent year-over-year increase in annual recurring revenue.",
+        "category": "Business"
+      },
+      {
+        "title": "Renewable Energy Mergers Surge as Utilities Decarbonize Grids",
+        "content": "Infrastructure funds acquired regional solar and battery storage developers to meet corporate clean power purchase agreements.",
+        "category": "Business"
+      },
+      {
+        "title": "Retail Chains Invest in Automated Micro-Fulfillment Warehouses",
+        "content": "National grocers and apparel retailers deployed robotic picking systems inside urban stores to cut same-day delivery expenses.",
+        "category": "Business"
+      }
+    ],
+    "Entertainment": [
+      {
+        "title": "Independent Drama Wins Top Jury Prize at International Film Festival",
+        "content": "Critics praised the director's minimalist cinematography and nuanced performances in the low-budget family drama.",
+        "category": "Entertainment"
+      },
+      {
+        "title": "Symphony Orchestra Announces Season Featuring Contemporary Composers",
+        "content": "The philharmonic program pairs classical Beethoven symphonies with newly commissioned works by emerging conductors.",
+        "category": "Entertainment"
+      },
+      {
+        "title": "Streaming Platforms Shift Focus Toward Weekly Episode Releases",
+        "content": "Media executives noted that serialized weekly drops sustain audience discussion and reduce subscriber churn compared to full-season dumps.",
+        "category": "Entertainment"
+      },
+      {
+        "title": "Historical Novel Adapted Into Six-Part Television Miniseries",
+        "content": "Production designers recreated nineteenth-century European architecture on location for the upcoming prestige drama.",
+        "category": "Entertainment"
+      },
+      {
+        "title": "Vinyl Record Sales Grow for Seventeenth Consecutive Year",
+        "content": "Independent record stores reported strong demand for remastered classic albums and limited-edition indie releases.",
+        "category": "Entertainment"
+      }
+    ],
+    "Health": [
+      {
+        "title": "Clinical Trial Shows Promise for Targeted Immunotherapy in Lung Cancer",
+        "content": "Oncologists reported significantly improved progression-free survival rates among patients receiving combination checkpoint inhibitors.",
+        "category": "Health"
+      },
+      {
+        "title": "Public Health Researchers Link Mediterranean Diet to Lower Stroke Risk",
+        "content": "A ten-year cohort study tracking nutrition habits found diets rich in olive oil, legumes, and fish correlated with better vascular health.",
+        "category": "Health"
+      },
+      {
+        "title": "Sleep Medicine Specialists Highlight Role of Circadian Rhythm in Immunity",
+        "content": "Controlled laboratory studies demonstrated that consistent sleep schedules strengthen T-cell response and metabolic regulation.",
+        "category": "Health"
+      },
+      {
+        "title": "New Rapid Diagnostic Test Detects Bacterial Infections Within Twenty Minutes",
+        "content": "Hospital laboratories evaluated a microfluidic assay designed to distinguish bacterial from viral pathogens and curb antibiotic overuse.",
+        "category": "Health"
+      },
+      {
+        "title": "Cardiologists Recommend Regular Resistance Training Alongside Aerobic Exercise",
+        "content": "Updated preventive cardiology guidelines emphasize twice-weekly strength workouts to improve insulin sensitivity and blood pressure.",
+        "category": "Health"
+      }
+    ],
+    "Politics": [
+      {
+        "title": "Parliament Passes Bipartisan Infrastructure and Grid Modernization Bill",
+        "content": "Lawmakers approved funding for highway repairs, rural water systems, and high-voltage transmission lines after weeks of committee debate.",
+        "category": "Politics"
+      },
+      {
+        "title": "Foreign Ministers Convene Summit on Maritime Trade Security",
+        "content": "Diplomatic delegations negotiated joint coast guard patrols and dispute resolution protocols to safeguard international shipping lanes.",
+        "category": "Politics"
+      },
+      {
+        "title": "Election Commission Launches Digital Voter Registration Verification Portal",
+        "content": "Officials introduced an encrypted online lookup tool allowing citizens to confirm polling station assignments ahead of regional elections.",
+        "category": "Politics"
+      },
+      {
+        "title": "Senate Committee Holds Hearings on Artificial Intelligence Governance",
+        "content": "Technology policy experts testified on algorithmic transparency, copyright protections, and safety standards for frontier models.",
+        "category": "Politics"
+      },
+      {
+        "title": "Municipal Council Approves Zoning Reform to Expand Affordable Housing",
+        "content": "City legislators voted to allow higher-density residential construction near public transit corridors.",
+        "category": "Politics"
+      }
+    ],
+    "Sports": [
+      {
+        "title": "National Football Squad Secures Championship Berth in Overtime Thriller",
+        "content": "A late fourth-quarter defensive interception set up a decisive field goal in overtime, sending the home side to the title match.",
+        "category": "Sports"
+      },
+      {
+        "title": "Olympic Sprinter Breaks Meet Record in 200-Meter Final",
+        "content": "The defending gold medalist surged out of the curve with a powerful finish to clock the fastest time of the outdoor track season.",
+        "category": "Sports"
+      },
+      {
+        "title": "Grand Slam Tennis Final Goes Five Sets in Four-Hour Classic",
+        "content": "Both baseline competitors traded break points throughout the deciding set before an unforced error sealed the tournament trophy.",
+        "category": "Sports"
+      },
+      {
+        "title": "Basketball Franchise Acquires All-Star Forward in Three-Team Trade",
+        "content": "Front office executives finalized a multi-player deal involving future first-round draft picks to bolster perimeter defense before playoffs.",
+        "category": "Sports"
+      },
+      {
+        "title": "Formula One Team Introduces Aerodynamic Floor Upgrade Ahead of Grand Prix",
+        "content": "Engineers redesigned the diffuser and sidepod airflow channels to reduce drag on high-speed straights during qualifying sessions.",
+        "category": "Sports"
+      }
+    ],
+    "Technology": [
+      {
+        "title": "Breakthrough in Quantum Processor Error Correction",
+        "content": "Researchers unveiled a new superconducting quantum chip architecture capable of reducing qubit decoherence rates by forty percent during multi-gate operations.",
+        "category": "Technology"
+      },
+      {
+        "title": "Open Source AI Models Rival Proprietary Systems in Reasoning",
+        "content": "Software engineers benchmarked several open-weight transformer models on complex coding and mathematical synthesis tasks, showing near-parity performance.",
+        "category": "Technology"
+      },
+      {
+        "title": "Cloud Providers Expand Sovereign Data Center Infrastructure",
+        "content": "Enterprise cloud vendors announced multi-billion dollar investments in regional server clusters to comply with strict data residency and latency rules.",
+        "category": "Technology"
+      },
+      {
+        "title": "Zero-Day Vulnerability Patched in Widely Used Web Server",
+        "content": "Cybersecurity teams issued an urgent security update after discovering a remote code execution flaw affecting millions of enterprise web servers.",
+        "category": "Technology"
+      },
+      {
+        "title": "Next-Generation Solid State Batteries Enter Pilot Production",
+        "content": "Electric vehicle suppliers began small-batch manufacturing of lithium-metal solid state cells promising faster charging and higher energy density.",
+        "category": "Technology"
+      }
+    ]
+  }
+}
